@@ -1,0 +1,25 @@
+/* Estilos personalizados para el efecto de scroll (Scroll-Fade) */
+.fade-in-on-scroll {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+  will-change: opacity, transform;
+}
+
+.fade-in-on-scroll.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Ajustes visuales estilo Cisco */
+.cisco-blue {
+  background-color: #049fd9;
+}
+
+.hero-overlay-card {
+  min-height: 400px;
+}
+
+.hero-overlay-card img {
+  max-height: 450px;
+}
